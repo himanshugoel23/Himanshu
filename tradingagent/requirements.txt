@@ -1,3 +1,4 @@
 anthropic>=0.40
 pandas>=2.0
 numpy>=1.26
+kiteconnect>=5.0
